@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ফ্রি কোর্স রেজিস্ট্রেশন ফর্ম</title>
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  color: #000000;
+}
+
+.form-container {
+  background-color: #ffffff;
+  border-radius: 20px;
+  padding: 50px 40px;
+  width: 500px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 36px;
+  font-weight: 800;
+}
+
+p.subtext {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.help-text {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #000000;
+}
+
+.help-text span {
+  color: #ff1c1c;
+}
+
+input[type="text"], input[type="email"], input[type="file"] {
+  width: 100%;
+  padding: 16px;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  font-size: 18px;
+  color: #000000;
+  background-color: #ffffff;
+}
+
+.radio-group {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.radio-label {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 700;
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #000;
+  border-radius: 12px;
+  margin: 0 5px;
+  justify-content: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  background-color: #ffffff;
+  color: #000000;
+}
+
+.radio-label:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.radio-label input {
+  margin-right: 10px;
+}
+
+.highlight-box {
+  background-color: #f5f5f5;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 30px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 28px;
+  font-weight: 800;
+  color: #000000;
+  cursor: pointer;
+}
+
+.wallet-tick {
+  margin-left: 10px;
+  color: green;
+  font-size: 28px;
+  font-weight: 800;
+}
+
+button {
+  width: 100%;
+  padding: 18px;
+  background-color: #000000;
+  border: none;
+  border-radius: 15px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #ffffff;
+  cursor: pointer;
+  transition: transform 0.25s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+</style>
+</head>
+<body>
+<div class="form-container">
+<h2>🎓 ফ্রি কোর্স রেজিস্ট্রেশন</h2>
+<p class="subtext">মাত্র <b>৩৯০৳ টুলস ফি</b> দিয়ে আসন নিশ্চিত করুন</p>
+
+<!-- Payment options উপরে -->
+<label>পেমেন্ট মাধ্যম</label>
+<div class="help-text">যে মাধ্যমে টাকা পাঠাচ্ছেন তা বেছে নিন <span>অবশ্যই</span></div>
+<div class="radio-group">
+  <label class="radio-label">
+    <input type="radio" name="payment" value="bKash"> bKash ✔
+  </label>
+  <label class="radio-label">
+    <input type="radio" name="payment" value="Nagad"> Nagad ✔
+  </label>
+  <label class="radio-label">
+    <input type="radio" name="payment" value="Rocket"> Rocket ✔
+  </label>
+</div>
+
+<!-- Wallet number with tick -->
+<div class="highlight-box" id="walletBox" title="Click to copy wallet number">
+  ওয়ালেট নাম্বার: <span id="walletNumber">01871077790</span> <span class="wallet-tick">✔</span>
+</div>
+
+<form id="enrollForm">
+<label>পূর্ণ নাম</label>
+<div class="help-text">আপনার পুরো নাম লিখুন যেমন: <span>জন দ্য ডেভেলপার</span></div>
+<input type="text" name="fullname" required>
+
+<label>ব্যাচ নং</label>
+<div class="help-text">যে ব্যাচে কোর্স করছেন সেই নাম্বার <span>অবশ্যই দিন</span></div>
+<input type="text" name="batch" required>
+
+<label>হোয়াটসঅ্যাপ নাম্বার</label>
+<div class="help-text">আপডেট পেতে নাম্বার দিন <span>সঠিকভাবে</span></div>
+<input type="text" name="whatsapp">
+
+<label>ইমেইল ঠিকানা</label>
+<div class="help-text">সঠিক ইমেইল প্রদান করুন <span>যেমন: example@gmail.com</span></div>
+<input type="email" name="email" required>
+
+<label>যে নাম্বার থেকে টাকা পাঠানো হয়েছে</label>
+<div class="help-text">উক্ত নাম্বারটি দিন <span>সঠিকভাবে</span></div>
+<input type="text" name="sender" required>
+
+<label>লেনদেন আইডি (Transaction ID)</label>
+<div class="help-text">লেনদেন আইডি সঠিকভাবে দিন <span>যেমন: ABC123XYZ</span></div>
+<input type="text" name="trxid" required>
+
+<label>লেনদেন স্ক্রিনশট</label>
+<div class="help-text">স্ক্রিনশট আপলোড করুন <span>সঠিক ফাইল</span></div>
+<input type="file" name="screenshot" accept="image/*" required>
+
+<button type="submit">✅ রেজিস্ট্রেশন সম্পন্ন করুন</button>
+</form>
+</div>
+
+<script>
+// Copy function for wallet number
+const walletBox = document.getElementById('walletBox');
+const walletNumber = document.getElementById('walletNumber');
+walletBox.addEventListener('click', () => {
+  navigator.clipboard.writeText(walletNumber.textContent).then(() => {
+    alert('ওয়ালেট নাম্বার কপি হয়েছে: ' + walletNumber.textContent);
+  }).catch(err => {
+    alert('কপি করা যায়নি!');
+  });
+});
+
+// Form submission and redirect based on payment
+const form = document.getElementById('enrollForm');
+form.addEventListener('submit', e => {
+  e.preventDefault();
+  const paymentMethod = form.payment.value;
+  if(paymentMethod === "bKash") {
+    window.location.href = "https://bKash.com";
+  } else if(paymentMethod === "Nagad") {
+    window.location.href = "https://Nagad.com";
+  } else if(paymentMethod === "Rocket") {
+    window.location.href = "https://Rocket.com";
+  } else {
+    alert("অনুগ্রহ করে একটি পেমেন্ট মাধ্যম বেছে নিন।");
+  }
+});
+</script>
+</body>
+</html>
